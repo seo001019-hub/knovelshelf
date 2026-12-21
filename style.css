@@ -1,0 +1,37 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 15px;
+    padding: 24px;
+}
+
+h1 { 
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+p {
+    border: 1px solid gray;
+    min-width: 60px;
+    height: 140px;
+    writing-mode: vertical-lr;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+p:nth-child{
+    margin-right: 10px;
+}
